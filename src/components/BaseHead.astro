@@ -99,7 +99,13 @@ const websiteJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   name: SITE_NAME,
-  url: siteBase.toString(),
+  alternateName: [
+    'SRKR',
+    'S.R.K.R. Engineering College',
+    'Sagi Rama Krishnam Raju Engineering College',
+    'srkrec.ac.in'
+  ],
+  url: 'https://www.srkrec.ac.in/',
   potentialAction: {
     '@type': 'SearchAction',
     target: `${siteBase.toString().replace(/\/$/, '')}/?q={search_term_string}`,
