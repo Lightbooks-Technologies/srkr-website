@@ -19561,15 +19561,11 @@ xclip
 }
 /* Hide the curriculum link by default inside the card */
 .single-cat-item .cat-link-arrow {
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity 0.2s ease, visibility 0.2s ease;
-}
-
-/* Reveal the link when hovering over the card */
-.single-cat-item:hover .cat-link-arrow {
     opacity: 1;
     visibility: visible;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
 }
 .single-cat-item .cat-thumb {
   position: relative;
